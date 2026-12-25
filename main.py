@@ -43,3 +43,7 @@ def export():
 @app.get("/")
 def root():
     return FileResponse("cart.html")
+
+@app.get("/insure_widget.js")
+def widget():
+    return FileResponse("insure_widget.js", media_type="application/javascript")
