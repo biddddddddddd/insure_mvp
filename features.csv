@@ -1,0 +1,11 @@
+session_id,time_to_purchase,param_changes,conditions_awareness,time_on_conditions,basket_complexity,time_of_day,payout_preference,post_purchase_rationalization
+sess-1798224259029-m04my7oy0o,355,3,1,352,3,21,unknown,0
+sess-1798224444197-j891jzfljv,1,1,0,0,3,21,unknown,0
+sess-1798224613741-ca5eks0ui3,16,0,1,23,3,21,money,0
+sess-1798224630261-8fs4rhysug6,27,2,1,2,3,21,bonus,1
+sess-1798224657387-sorygwo3xp,9,1,0,0,3,21,money,0
+sess-1798224666589-l8t4pox2uab,12,0,1,13,3,21,money,0
+sess-1798224678194-tovji04xor,57,7,1,20,3,21,money,4
+sess-1798224734826-qp48o66wpsm,7,0,0,0,3,21,money,0
+sess-1798224741473-l4mubp79gbi,8,0,1,10,3,21,bonus,0
+sess-1798224749654-x90qo33q0m,165,7,0,0,3,21,bonus,5
